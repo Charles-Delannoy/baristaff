@@ -1,0 +1,9 @@
+<div class="sticky top-0 pl-20 relative w-full text-white bg-brown flex justify-left p-4">
+  <%= image_tag 'logo.png', class: 'h-18 top-0 left-0 pt-1 absolute'%>
+  <h1 class="text-4xl font-semibold">BariStaff</h1>
+  <ul class="ml-8 flex">
+    <%= render 'shared/menu_item', text: 'Home', path: '#' %>
+    <%= render 'shared/menu_item', text: 'Offers', path: '#' %>
+    <%= render 'shared/menu_item', text: 'Baristas', path: '#' %>
+  </ul>
+</div>

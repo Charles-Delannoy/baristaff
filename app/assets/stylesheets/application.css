@@ -15,7 +15,7 @@
   font-family: "Inter Tight", sans-serif;
  }
 
- #banner {
+ main {
   background-image: url(banner.png);
   opacity: 2;
  }

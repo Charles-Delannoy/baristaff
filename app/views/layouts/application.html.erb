@@ -23,7 +23,20 @@
   </head>
 
   <body class='h-screen'>
-    <main>
+    <main class='bg-no-repeat bg-top bg-cover bg-opacity-75 min-h-screen'>
+      <% if alert = flash[:alert] %>
+        <div class='flex justify-center'>
+          <p class="-bottom-0 absolute py-2 px-3 bg-red-50 mb-5 text-red-500 font-medium rounded-lg inline-block" id="alert"><%= alert %></p>
+        </div>
+      <% end %>
+
+      <% if notice = flash[:notice] %>
+        <div class='flex justify-center'>
+          <p class="-bottom-0 absolute py-2 px-3 bg-green-50 mb-5 text-green-500 font-medium rounded-lg inline-block" id="notice"><%= notice %></p>
+        </div>
+      <% end %>
+
+      <%= render 'shared/navbar' %>
       <%= yield %>
     </main>
   </body>

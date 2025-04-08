@@ -1,3 +1,7 @@
 <li class="h-full flex items-end p-2 pr-8 text-2xl font-extralight transition-all hover:font-light hover:text-yellow-100">
-  <%= link_to text, path %>
+  <% if local_assigns.has_key? :method %>
+    <%= link_to text, path, data: { "turbo-method": method } %>
+  <% else %>
+    <%= link_to text, path %>
+  <% end %>
 </li>

@@ -5,8 +5,10 @@
     <%= render 'shared/menu_item', text: 'Home', path: '#' %>
     <%= render 'shared/menu_item', text: 'Offers', path: '#' %>
     <%= render 'shared/menu_item', text: 'Baristas', path: '#' %>
-    <% if Current.user %>
-      <%= render 'shared/menu_item', text: 'Logout', path: session_path, method: :delete %>
-    <% end %>
   </ul>
+  <% if Current.user %>
+    <div class='ml-auto'>
+      <%= render 'shared/menu_item', text: 'Logout', path: session_path, method: :delete %>
+    </div>
+    <% end %>
 </div>
